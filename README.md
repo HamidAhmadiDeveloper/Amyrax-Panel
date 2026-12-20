@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/hero.png">
   <img src="docs/media/hero.gif" alt="Amyrax Panel — مدیریت کاربران، اتصال‌های چندپروتکلی و اشتراک هوشمند" width="100%">
